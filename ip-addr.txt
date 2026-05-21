@@ -1,0 +1,4 @@
+ip address = 192.168.154.130
+open ports :- 22/tcp  closed ssh
+	      80/tcp  open   http     Apache httpd
+	      443/tcp open   ssl/http Apache httpd
